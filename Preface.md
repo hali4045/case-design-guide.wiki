@@ -1,7 +1,7 @@
 This guide will teach you how to create a case and plate for a keyboard that is ready for prototyping. 
 
 This guide is for you if you want to learn how to make good products and be able to offer them to people. 
-This guide is not for you if you want to start a bullshit studio and sell a $200 low-effort board for $500. 
+This guide is not for you if you want to prioritize cashgrab-esque boards rather than something with good design.
 
 Good stuff to read: 
 - [ai03's Brutally honest truths](https://wiki.ai03.com/books/case-and-plate-design/page/brutally-honest-truths-of-designing-cases) 
