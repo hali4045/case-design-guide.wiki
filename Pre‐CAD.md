@@ -3,23 +3,51 @@ Although planning isn't strictly necessary, I like to have an idea in place so t
 
 Some useful features to plan before starting CAD are: 
 - General layout 
+    - 60? TKL? 1800? Maybe an XT column? 
 - Layout options 
+    - Stepped caps? Split left shift? Are you actually going to use full right shift on a 60? 
+    - If I offer ISO, would I want it to be on a different plate so it looks nicer and is easier to assemble? 
 - PCB compatibility 
+    - Do I want to design my own PCB or use an existing one? 
+    - Which way is the enter stab on an h60 again 
 - Mounting 
+    - Do I really want to prototype gaskets? 
+    - Can I offer two mounts here? 
 - Seams and bezels 
+    - Exaggerated seams? 
+    - Seamless? 
+    - Can I fit screws in here? 
 - Typing angle 
+    - Will this hurt? 
 - Front height 
+    - Will this hurt? 
 - Side profile 
-- Weight structure 
+    - Is this machinable on a 4-axis without side setups? 
+    - Is this machinable at all? 
+    - Did someone do this before and was it ugly? 
+    - Can I do it anyways and make it not ugly? 
+- Structure and assembly 
+    - "Screwless"? 
+    - Brass weight? 
+    - Other internal pieces? 
 - Connectivity 
+    - Bluetooth? 
+    - Daughterboards? 
 
 Some useful aspects to plan before starting CAD are: 
 - **Feel** 
+    - Soft? Stiff? The illusion of choice? 
 - **Sound** 
+    - Dense? Muted? Tinny? 
 - **Aesthetics** 
+    - Elements taken from an existing thing? Recurring themes? Kpop signature? 
 - Price 
+    - Will people even be able to buy this? 
 - Materials 
+    - Polycarbonate top? Polycarbonate everything? 
 - Finishes 
+    - PVD? Ano colour options? Raw? 
+    - Can someone do FMJ chamfers again? Other than Owlab? 
 
 # Making the layout 
 The typical way to begin designing a keyboard is to make a layout in [Keyboard Layout Editor](https://www.keyboard-layout-editor.com/) (KLE), which is then used in an online plate generator to get a 2D .dxf file to insert in CAD. You can skip this step if you're designing based off of a plate file. 
