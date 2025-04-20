@@ -5,6 +5,7 @@ A layout is the arrangement of keys on the keyboard. Technically speaking, any a
 - Numpad/20% 
 - 40% 
 - 60% 
+- Alice
 - 65% 
 - 75% 
 - TKL/80% 
@@ -13,7 +14,7 @@ A layout is the arrangement of keys on the keyboard. Technically speaking, any a
 
 Note that percentages are *incredibly* approximate and are better used as names rather than the numbers they correspond to. 
 
-Additionally, layouts usually have elements or options that can either be fixed in place or be adjusted depending on the user's preference. Some of these include: 
+Additionally, layouts usually have options that can either be fixed in place or be adjusted depending on the user's preference. Some of these include: 
 - F12/F13 
 - Full/split Backspace 
 - ANSI/ISO/big-ass Enter 
