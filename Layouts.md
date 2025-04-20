@@ -1,7 +1,7 @@
 *This page is largely an infodump. Read only what you want/need to.* 
 
 # Layouts 
-A layout is the arrangement of keys on the keyboard. Technically speaking, any 3D arrangement of keys can be a layout, however, a good many have been popularized. Some of these include: 
+A layout is the arrangement of keys on the keyboard. Technically speaking, any arrangement of keys can be a layout, however, a good many have been popularized. Some of these include: 
 - Numpad/20% 
 - 40% 
 - 60% 
@@ -18,10 +18,7 @@ Additionally, layouts usually have elements or options that can either be fixed 
 - Full/split Backspace 
 - ANSI/ISO/big-ass Enter 
 - Full/split Shifts 
-- Moogle (standard)/Tsangan bottom row 
+- Standard (moogle)/Tsangan bottom row 
 - WKL/HHKB blockers 
 
 For most case design purposes, you can pick one of the above layouts and include compatibility for some of the above options. 
-
-Below are some more details about layout terminology and corresponding changes. 
-
