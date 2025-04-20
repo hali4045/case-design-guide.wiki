@@ -1,5 +1,5 @@
 # Planning 
-Planning is a core component of case design. Although thorough plans for keyboards are not always necessary, they help to mitigate interference in features. 
+Although planning isn't strictly necessary, I like to have an idea in place so that I don't get lost in the middle of CAD. 
 
 Some useful features to plan before starting CAD are: 
 - General layout 
